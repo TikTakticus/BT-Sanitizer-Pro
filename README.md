@@ -74,7 +74,7 @@ Das Programm ist links in klare Bereiche aufgeteilt. Hier siehst du, was welcher
 
 ---
 
-## 3. Was du vorher brauchst & Schnellstart
+## 3. Download, Voraussetzungen & Schnellstart
 
 ### Wichtig vorab: Browser vs. Windows-`.exe`
 Die Online-Vorschau im Webbrowser ist nur zum Anschauen und Ausprobieren da – ein Browser darf aus Sicherheitsgründen **nicht** direkt in dein Windows eingreifen. Für echte Reparaturen brauchst du die **Windows-`.exe`** (oder das PowerShell-Skript `BT-Sanitizer-AutoFix.ps1`).
@@ -103,7 +103,7 @@ Mache einen Doppelklick auf die Datei **`1_KLICK_EXE_BAUEN.bat`** im Hauptordner
 
 ---
 
-## 4. Alltags-Tipps & „Wenn mal was klemmt“
+## 4. Tipps & „Wenn mal was klemmt“
 
 - **Das Fenster ist zu, aber das Programm läuft noch?**
   Ein Klick auf das **`X`** oben rechts minimiert BT-Sanitizer Pro absichtlich nur in den **System-Tray** (das kleine runde Symbol unten rechts neben der Windows-Uhr). Wenn du es komplett schließen willst, klicke mit der **rechten Maustaste** auf das kleine Symbol und wähle **„Beenden“**.
@@ -111,7 +111,7 @@ Mache einen Doppelklick auf die Datei **`1_KLICK_EXE_BAUEN.bat`** im Hauptordner
   Das passiert manchmal bei älteren Lautsprechern oder Controllern, die keine starke 128-Bit-Verschlüsselung können. BT-Sanitizer Pro erkennt diesen Windows-Hinweis (*Event-ID 48*) automatisch. Gehe einfach in den Bereich **Security-Hardening** und wähle dort **„7 Bytes (56-Bit)“** oder klicke auf **„1-Klick-Rollback“**.
 - **Wo finde ich meine Backups und Protokolle, wenn etwas schiefläuft?**
   Das Programm legt niemals Müll in deinem Programmordner ab. Alles liegt sauber unter:
-  - Backups: `%LOCALAPPDATA%\Sanizer\backups` (einen Doppelklick auf eine `.reg`-Datei dort stellt die alten Registry-Werte wieder her)
+  - Backups: `%LOCALAPPDATA%\Sanizer\backups` (ein Doppelklick auf eine `.reg`-Datei dort stellt die alten Registry-Werte wieder her)
   - Protokolle (Logs): `%LOCALAPPDATA%\Sanizer\logs`
   Beide Ordner kannst du direkt über den Bereich **Anleitung & Hilfe** öffnen.
 - **Beim Bauen der `.exe` kommt der Fehler „dist_exe gesperrt / EBUSY“?**
@@ -121,10 +121,14 @@ Mache einen Doppelklick auf die Datei **`1_KLICK_EXE_BAUEN.bat`** im Hauptordner
 
 ---
 
-## 5. Lizenz & Hinweis
+## 5. Lizenz, Copyright & rechtlicher Hinweis
 
-- **Lizenz:** MIT-Lizenz (Details in der Datei [LICENSE](./LICENSE))
-- **Autor / Urheber:** © 2026 Tiktakticus
+**Copyright © 2026 Tiktakticus**
+
+Dieses Projekt ist **veröffentlicht unter der MIT-Lizenz** (vollständiger Lizenztext in [LICENSE](./LICENSE)).
+Du darfst dieses Programm kostenlos nutzen, kopieren und anpassen – solange der Copyright-Hinweis (`Tiktakticus`) erhalten bleibt.
+
 - **Datenschutz:** 100 % lokal auf deinem PC – keine Cloud, keine Datensammlung, keine Telemetrie (Details in [PRIVACY.md](./PRIVACY.md)).
-- **Haftungshinweis:** Die Software wird „wie besehen“ ohne Gewährleistung bereitgestellt (siehe [LICENSE](./LICENSE)). Auch wenn vor Änderungen automatisch Backups angelegt werden, nutzt du System-Reparaturwerkzeuge auf eigene Verantwortung.
+- **Haftungs- & Drittanbieter-Hinweis:** Nutzung auf eigene Gefahr, ohne Gewährleistung. Falls externe Dienste, Datenquellen, Bibliotheken oder Marken Dritter genutzt werden (z. B. Windows, Bluetooth oder die verwendeten Open-Source-Bibliotheken in [THIRD_PARTY_LICENSES.md](./THIRD_PARTY_LICENSES.md)), liegen deren Rechte bei den jeweiligen Eigentümern; es besteht keine offizielle Verbindung zu diesen Anbietern.
 - **Support & Sicherheitsmeldungen:** Bitte ausschließlich über [GitHub Issues](https://github.com/chrisbinda99-a11y/bt-sanitizer-pro/issues) bzw. [GitHub Security Advisories](https://github.com/chrisbinda99-a11y/bt-sanitizer-pro/security/advisories).
+
