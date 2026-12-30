@@ -2,11 +2,7 @@
 
 Wenn dein Bluetooth unter Windows 10 oder 11 spinnt – Kopfhörer verbinden sich nicht mehr, der Ton bricht ab, alte Geräte hängen als „Geister“ im System oder der Adapter zeigt einen gelben Fehlercode – räumt **BT-Sanitizer Pro** das für dich auf.
 
-- **Projekt-Seite:** https://github.com/chrisbinda99-a11y/bt-sanitizer-pro
-- **Online-Vorschau (nur zum Anschauen im Browser):** https://chrisbinda99-a11y.github.io/bt-sanitizer-pro/
-- **Fragen, Wünsche & Fehler melden:** https://github.com/chrisbinda99-a11y/bt-sanitizer-pro/issues
-- **Sicherheitsprobleme melden:** https://github.com/chrisbinda99-a11y/bt-sanitizer-pro/security/advisories
-
+- **Projekt-Seite:** https://github.com/TikTakticus/BT-Sanitizer-Pro
 ---
 
 ## 1. Was macht das Programm eigentlich?
